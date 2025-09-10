@@ -1,0 +1,23 @@
+{
+  "name": "payment-component-supabase",
+  "version": "1.0.0",
+  "description": "Componente completo de pagamentos com relatórios para React + Supabase",
+  "main": "index.tsx",
+  "keywords": [
+    "react",
+    "typescript",
+    "supabase",
+    "payment",
+    "reports",
+    "tailwind"
+  ],
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "lucide-react": "^0.344.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
